@@ -10,7 +10,7 @@
 </head>
 <body>
 // Sonic Lore Studio — Service Worker v1
-const CACHE_NAME = 'sonic-lore-v16';
+const CACHE_NAME = 'sonic-lore-v17';
 const ASSETS = [
   '/',
   '/index.html',
